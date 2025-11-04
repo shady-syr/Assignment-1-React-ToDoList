@@ -1,0 +1,47 @@
+body {
+  width: 70%;
+  margin: auto;
+  background-color: rgb(243, 238, 238);
+}
+
+h2 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  margin-bottom: 20px;
+}
+
+.output-List {
+  list-style: none;
+  padding: 0;
+}
+
+.output-List li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.output-List li h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.output-List li p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.output-List li button {
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.btn-danger {
+  font-size: 0.75rem;
+}
